@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lista de Supermercado</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>🛒 Lista de Supermercado</h1>
+
+<p>Selecione os produtos e monte sua lista</p>
+
+</header>
+
+
+
+<main>
+
+
+<div id="produtos"></div>
+
+<!-- SEÇÃO: ADICIONAR ITEM PERSONALIZADO -->
+<section class="adicionar-item">
+    <h2>➕ Adicionar item personalizado</h2>
+    <div class="form-item">
+        <input 
+            type="text" 
+            id="novoItemNome" 
+            placeholder="Nome do produto"
+            class="input-nome"
+        >
+        <input 
+            type="number" 
+            id="novoItemQuantidade" 
+            placeholder="Qtd"
+            min="1"
+            value="1"
+            class="input-quantidade"
+        >
+        <select id="novoItemCategoria" class="input-categoria">
+            <option value="">Nova categoria</option>
+        </select>
+        <button onclick="adicionarItemPersonalizado()" class="btn-adicionar">
+            ➕ Adicionar
+        </button>
+    </div>
+</section>
+
+
+<section class="resultado">
+
+
+<h2>📋 Lista gerada</h2>
+
+
+<textarea 
+id="listaFinal"
+placeholder="Sua lista aparecerá aqui">
+</textarea>
+
+
+
+<div class="botoes">
+
+<button onclick="gerarLista()">
+📋 Gerar lista
+</button>
+
+
+<button onclick="copiarLista()">
+📋 Copiar
+</button>
+
+
+<button onclick="enviarWhatsApp()">
+💬 WhatsApp
+</button>
+
+<button onclick="limparSelecao()" class="btn-limpar-selecao">
+🧹 Limpar seleção
+</button>
+
+<button onclick="limparTodos()" class="btn-limpar">
+🗑️ Limpar tudo
+</button>
+
+
+</div>
+
+
+</section>
+
+
+</main>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
